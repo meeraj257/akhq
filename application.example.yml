@@ -225,6 +225,9 @@ akhq:
           # Regexp list to filter consumer groups visible for group
           consumer-groups-filter-regexp:
             - "consumer.*"
+          # Regexp list to filter ACLs visible for group
+          acls-filter-regexp:
+            - "^User:admin.*$"
       topic-reader: # unique key
         name: topic-reader # Other group
         roles:

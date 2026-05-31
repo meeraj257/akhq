@@ -167,6 +167,9 @@ akhq:
         - registry/read
         - acls/read
         - connect/read
+        attributes:
+          acls-filter-regexp:
+            - "^User:reader.*$"
       no-roles:
         name: no-roles
         roles: []
